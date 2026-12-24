@@ -250,6 +250,8 @@ contas, banco de dados e regras de acesso|accounts, database and access rules|cu
 27 tabelas do banco de dados|27 database tables|27 tablas de la base de datos
 letreiro, extintor e fogo em 3D|3D lettering, extinguisher and fire|letrero, extintor y fuego en 3D
 linhas e traços da abertura|lines and strokes of the opening|líneas y trazos de la apertura
+estrutura das páginas|page structure|estructura de las páginas
+visual e adaptação ao celular|look and mobile layout|aspecto y adaptación al celular
 desenho de telas|screen design|diseño de pantallas
 busca, anúncios e contas|search, listings and accounts|búsqueda, anuncios y cuentas
 regras do servidor, com Spring Boot|server rules, with Spring Boot|reglas del servidor, con Spring Boot
