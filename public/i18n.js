@@ -132,7 +132,10 @@ Próximos projetos|Next projects|Próximos proyectos
 Este espaço está reservado para os trabalhos que entram a seguir.|This space is reserved for the work that comes next.|Este espacio está reservado para los trabajos que vienen.
 Ferramentas e onde foram usadas|Tools and where they were used|Herramientas y dónde se usaron
 Escolha uma para ver o projeto.|Pick one to see the project.|Elige una para ver el proyecto.
-Experiência na Engeman|Experience at Engeman|Experiencia en Engeman
+Experiência|Experience|Experiencia
+Freelancer|Freelancer|Freelancer
+Sites, aplicativos e sistemas|Websites, apps and systems|Sitios, aplicaciones y sistemas
+desde 2024|since 2024|desde 2024
 Formação|Education|Formación
 Assistente de Compras|Purchasing Assistant|Asistente de Compras
 Estagiário|Intern|Pasante
