@@ -48,7 +48,7 @@ const rota=primeira=>{if(doca.roda)return;fechaMenus();const h=location.hash.sli
  if(v===atual){if(e)e.scrollIntoView({behavior:calmo?'instant':'smooth'});else scrollTo({top:0,behavior:calmo?'instant':'smooth'});return}
  const P=ponto||[innerWidth/2,innerHeight/2];ponto=null;if(calmo||window.PARADO){poe(v,alvo);return}
  const indo=v==='portfolio',l=indo?letras():null;porta.classList.add('on');
- doca.passa(indo?1:0,{x:P[0],y:P[1],letras:l,troca:()=>{poe(v,alvo);if(!indo)campo.alvo('',true)}}).then(()=>{if(!indo)campo.alvo(pedido||'logo');return porta.animate({opacity:[1,0]},{duration:indo&&!alvo?180:300,easing:'ease'}).finished}).then(()=>{porta.classList.remove('on');doca.para();if(indo&&!alvo)ondas();
+ doca.passa(indo?1:0,{x:P[0],y:P[1],letras:l,troca:()=>{poe(v,alvo);if(!indo)campo.alvo('',true)}}).then(()=>{if(!indo)campo.alvo(palavra(pedido||'logo'));return porta.animate({opacity:[1,0]},{duration:indo&&!alvo?180:300,easing:'ease'}).finished}).then(()=>{porta.classList.remove('on');doca.para();if(indo&&!alvo)ondas();
   /* se a pessoa usou voltar no meio do caminho, segue para o destino certo */
   if(location.hash.slice(1)!==h)rota()})};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey)return;const h=a.getAttribute('href');if(h.length<2)return;e.preventDefault();const b=a.getBoundingClientRect();ponto=e.detail?[e.clientX,e.clientY]:[b.left+b.width/2,b.top+b.height/2];if(location.hash===h)rota();else location.hash=h});
@@ -88,8 +88,9 @@ let rel=[];const roda=()=>{rel.forEach(clearTimeout);const l=[...passo.children]
 {const im=$$('#toque img');let n=0;const m=()=>im.forEach((e,i)=>e.style.transform=`translateX(${i<n?-30:i>n?100:0}%)`);m();$('#toque').onclick=()=>{n=(n+1)%im.length;m()}}
 
 const q=$('#q'),achados=$('#achados'),limpa=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ');
-const VAZIAS=new Set('um uma o a os as de da do para pra meu minha que quero preciso com e em no na fazer criar ter meus minhas por'.split(' '));
-const IND=SERV.map(s=>({n:limpa(s[0]).split(' ').filter(w=>!VAZIAS.has(w)),k:s[4].split(' ')}));
+const VAZIAS=new Set('um uma o a os as de da do para pra meu minha que quero preciso com e em no na fazer criar ter meus minhas por the to for my need want an quiero necesito mi el la los las una para hacer'.split(' '));
+const MAIS=['website company corporate institutional landing restaurant clinic lawyer sitio empresa negocio','sales sell shop store product course event menu checkout order ventas tienda producto curso evento','mobile phone social fitness health aplicacion movil celular red salud','data chart spreadsheet report metrics analytics finance purchasing datos planilla informe metricas finanzas compras','automate automation robot repetitive task integration tarea repetida automatizar integracion correo','portal customer supplier document management stock inventory booking clientes proveedores documentos gestion inventario','interface screen brand redesign color pantalla marca diseno rediseno interfaz','prototype idea startup test ai quick idea prueba prototipo rapido'];
+const IND=SERV.map((s,i)=>({n:limpa(s[0]).split(' ').filter(w=>!VAZIAS.has(w)),k:(s[4]+' '+MAIS[i]).split(' ')}));
 const acha=t=>{const ps=limpa(t).split(' ').filter(w=>w.length>1&&!VAZIAS.has(w));return IND.map((s,i)=>{let n=0;for(const p of ps){const g=(l,v)=>l.reduce((m,w)=>Math.max(m,w===p?v:p.length>2&&(w.startsWith(p)||(p.startsWith(w)&&w.length>3))?v*.7:0),0);n+=Math.max(g(s.n,3),g(s.k,2))}return[n,i]}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).slice(0,3).map(a=>a[1])};
 const vai=i=>{achados.innerHTML='';pedido='';if(mq.matches||calmo){abre(i);setTimeout(()=>itens[i].scrollIntoView({block:'start',behavior:calmo?'auto':'smooth'}),60)}else vaiServ(i);$('.cab',itens[i]).focus({preventScroll:true})};
 const PAL=['site','vendas','aplicativo','dashboard','automação','sistema','design','protótipo'];let pedido='';
@@ -135,7 +136,8 @@ const pintaNasce=p=>{const q=p*4,n=Math.min(3,q|0),f=q-n;tracos.forEach((e,i)=>e
 const tempo=$('#tempo');
 
 /* abertura: a rolagem troca a palavra escrita pelos traços */
-const FALA=['logo','sites','apps','sistemas'];let pHero=0;function pintaHero(p){if(p!==undefined)pHero=p;campo.alvo(pedido||FALA[Math.min(3,pHero*4.200|0)])}
+const PLV={en:{sites:'sites',site:'website',sistemas:'systems',sistema:'system',vendas:'sales',aplicativo:'app','automação':'automation','protótipo':'prototype'},es:{sites:'sitios',site:'sitio',vendas:'ventas',aplicativo:'aplicación','automação':'automatización',design:'diseño','protótipo':'prototipo'}},palavra=p=>PLV[LING()]?.[p]||p;addEventListener('idioma',()=>pintaHero());
+const FALA=['logo','sites','apps','sistemas'];let pHero=0;function pintaHero(p){if(p!==undefined)pHero=p;campo.alvo(palavra(pedido||FALA[Math.min(3,pHero*4.200|0)]))}
 const CENAS=[[$('#heroi'),preso,pintaHero],[cvy,preso,pintaMuro],[cs,preso,pintaServ],[nasce,preso,pintaNasce],
  [tempo,e=>lim((innerHeight*.92-e.getBoundingClientRect().top)/(innerHeight*.5)),p=>$$('li',tempo).forEach((l,i)=>l.style.setProperty('--p',1-(1-trecho(p,i*.2,.55+i*.2))**3))]].map(([e,m,f])=>({e,m,f,v:null}));
 mq.addEventListener('change',()=>{poeProva();const a=Math.max(0,aberto);aberto=-1;abre(a)});
@@ -164,7 +166,7 @@ const FORM=[['Engenharia de Software','Wyden Unifavip','cursando'],['Análise de
 const FER='React, Next.js, TypeScript, Node.js, React Native, Flutter, Python, Pandas, PostgreSQL, Supabase, Power BI, Tailwind, Figma e Docker.';
 const dl=l=>l.map(([a,b,c])=>`<div><dt>${a}</dt><dd>${b}, ${c}</dd></div>`).join('');{const M=(a,m)=>((a-2023)*12+m-1)/48*100,T=[['Jovem Aprendiz',M(2023,10),M(2025,6)],['Estagiário',M(2025,9),M(2025,11)],['Assistente de Compras',M(2025,10),M(2026,5)]];
 $('#tempo').innerHTML='<h3>Experiência na Engeman</h3><div class="anos"><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div><ul>'+T.map(([n,a,b],i)=>`<li class="${a>50?'dir':''}" style="--i:${a}%;--w:${b-a}%"><i></i><div><strong>${n}</strong><br><span>${EXP[2-i][2]}</span></div></li>`).join('')+'</ul>'}$('#form').innerHTML=dl(FORM);
-const copia=async(b,t)=>{const a=b.dataset.t||(b.dataset.t=b.textContent);let ok=true;try{await navigator.clipboard.writeText(t)}catch(e){ok=false}b.textContent=ok?'Copiado':'Não foi possível copiar';clearTimeout(b._t);b._t=setTimeout(()=>b.textContent=a,1800)};
+const copia=async(b,t)=>{const a=b.dataset.t||(b.dataset.t=b.id==='copia-cv'?'Copiar currículo':'Copiar');let ok=true;try{await navigator.clipboard.writeText(t)}catch(e){ok=false}b.textContent=ok?'Copiado':'Não foi possível copiar';clearTimeout(b._t);b._t=setTimeout(()=>b.textContent=a,1800)};
 $('#copia-cv').onclick=e=>copia(e.currentTarget,`Lucas Mateus\nDesenvolvedor full stack e designer de interfaces\nRecife, Pernambuco\n(81) 9 9982-8308, lucasmateus.dasilva@outlook.com\nlinkedin.com/in/lucas-mateus-b8abaa30b\ngithub.com/Lucasmateus-web\n\nExperiência\n${EXP.map(l=>l.join(', ')).join('\n')}\n\nFormação\n${FORM.map(l=>l.join(', ')).join('\n')}\n\nFerramentas\n${FER}\n\nTrabalhos\nCONS.TREIN, https://constrein.vercel.app\nIkaro Karkachi, https://ikarosolutions.vercel.app\nImovLife, plataforma de imóveis\nFluxCode TV, tela inicial para Smart TVs LG\nPainel de compras\nVYRO, rede social em construção`);
 $$('[data-copia]').forEach(b=>b.onclick=()=>copia(b,b.dataset.copia));
 
@@ -177,11 +179,11 @@ $$('[data-pausa]').forEach(b=>b.onclick=()=>{const p=window.PARADO=!window.PARAD
 
 /* ---------- contato ---------- */
 /* um pedido feito em outra parte da página chega escrito no formulário; o WhatsApp tem um botão só */
-document.addEventListener('click',e=>{const a=e.target.closest('[data-pede]');if(!a)return;const t=$('#texto-p');if(!t.value.trim()||t.value===t.dataset.auto)t.value=t.dataset.auto=a.dataset.pede;const d=$('dialog[open]');if(d){d.close();raiz.style.overflow=''}},true);
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pede]');if(!a)return;const t=$('#texto-p');if(!t.value.trim()||t.value===t.dataset.auto)t.value=t.dataset.auto=T(a.dataset.pede);const d=$('dialog[open]');if(d){d.close();raiz.style.overflow=''}},true);
 $$('.wz').forEach(b=>{const p=e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',e.clientX-r.left+'px');b.style.setProperty('--y',e.clientY-r.top+'px')};b.addEventListener('pointerenter',p);b.addEventListener('pointerleave',p)});
-$$('[data-zap]').forEach(a=>a.href=zap('Olá, Lucas! Vi o seu portfólio e quero conversar.'));
+const zl=()=>$$('[data-zap]').forEach(a=>a.href=zap(T('Olá, Lucas! Vi o seu portfólio e quero conversar.')));zl();addEventListener('idioma',zl);
 $('#pedido').addEventListener('submit',e=>{e.preventDefault();const n=$('#nome-p').value.trim(),t=$('#texto-p').value.trim();
- const a=document.createElement('a');a.href=zap(`Olá! ${n?`Meu nome é ${n}. `:''}Vim pelo site da FluxCode${t?`.\n\n${t}`:' e quero conversar sobre um projeto.'}`);a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove()});
+ const a=document.createElement('a');a.href=zap(`${T('Olá!')} ${n?`${T('Meu nome é')} ${n}. `:''}${T('Vim pelo site da FluxCode')}${t?`.\n\n${t}`:T(' e quero conversar sobre um projeto.')}`);a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove()});
 cenas();
 document.fonts.load('600 200px "Host Grotesk"').catch(()=>{}).then(()=>{rodape.alvo('FluxCode');[campo,viva,rodape].forEach(c=>{c.cache={}});rota(true)});
 }

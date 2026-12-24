@@ -6,6 +6,7 @@ Site da FluxCode e portfólio pessoal, em uma página só. `#empresa` abre a Flu
 - `public/site.js`: navegação, busca de serviços, projetos e contato
 - `public/campo.js`: letras e artes desenhadas em linhas
 - `public/porta.js`: passagem animada entre os dois sites
+- `public/i18n.js`: português, inglês e espanhol, e os modos claro e escuro
 - `public/img/`: telas, fotos e vídeos
 
 HTML, CSS e JavaScript, sem etapa de build. Para ver no computador: `npx serve public`.

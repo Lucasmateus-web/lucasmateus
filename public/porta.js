@@ -32,10 +32,10 @@ window.Porta=class{
   if(cheio&&this.h>=1&&this.fim){const r=this.fim;this.fim=null;r()}}
  para(){this.roda=false;this.M=null}
  linha(c){const p=lim(c)*(N-1),i=Math.min(N-2,p|0);return this.d*this.S+this.u[i]+(this.u[i+1]-this.u[i])*(p-i)}
- pinta(t){const{x,W,H,D,c,cy,nx,ny,pe,S,A,M,lado}=this,T=t/1000,h=this.h,cor=lado?'#111114':'#fff',luz=lado?'#5b48e8':VIOLETA;x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);x.globalAlpha=1;
+ pinta(t){const{x,W,H,D,c,cy,nx,ny,pe,S,A,M,lado}=this,T=t/1000,h=this.h,es=document.documentElement.classList.contains('escuro'),cor=lado?es?'#f2f2f5':'#111114':'#fff',fundo=lado?es?'#131318':'#fff':TINTA,luz=lado&&!es?'#5b48e8':VIOLETA;x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);x.globalAlpha=1;
   this.ondas=this.ondas.filter(o=>t-o.t<1700);const on=this.ondas.map(o=>({x:o.x,y:o.y,r:(t-o.t)*1.150,k:o.f*(1-(t-o.t)/1700)}));
   const pt=i=>{const l=this.d*S+this.u[i],a=i/(N-1)*A;return pe?[a,l]:[l,a]},R=new Path2D,z=lado?S+9:-9;R.moveTo(...pt(0));for(let i=1;i<N-1;i++){const a=pt(i),b=pt(i+1);R.quadraticCurveTo(a[0],a[1],(a[0]+b[0])/2,(a[1]+b[1])/2)}R.lineTo(...pt(N-1));if(pe){R.lineTo(W,z);R.lineTo(0,z)}else{R.lineTo(z,H);R.lineTo(z,0)}R.closePath();
-  if(this.coberto){x.fillStyle=lado?'#fff':TINTA;x.fillRect(0,0,W,H)}else{x.fillStyle=lado?'#fff':TINTA;x.fill(R)}
+  x.fillStyle=fundo;if(this.coberto)x.fillRect(0,0,W,H);else{x.fill(R);if(es){x.strokeStyle=VIOLETA;x.lineWidth=3;x.stroke(R)}}
   if(this.fio>0){const B=[new Path2D,new Path2D,new Path2D],r=W<700?95:190,lc=new Float32Array(pe?nx:ny);for(let i=0;i<lc.length;i++)lc[i]=this.linha(i*(pe?c:cy)/A);const cobre=t>this.tw+240;
   for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const px=i*c,py=j*cy,dl=(pe?py:px)-lc[pe?i:j];if(!this.coberto&&(dl>0)!==!!lado)continue;if(cobre&&M.o[j*nx+i])continue;
    let g=(Math.sin(px*.0062+T*.42)+Math.cos(py*.0085-T*.33)+Math.sin((px+py)*.0043+T*.24))*1.200,l=c*(.27+.17*Math.sin(px*.010-T*.9+py*.007)),w=0;
