@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "lucasmateus",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "main": "servidor/videos.js",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/img/*.mp4"] },
+  "routes": [
+    { "pattern": "usefluxcode.dev", "custom_domain": true },
+    { "pattern": "www.usefluxcode.dev", "custom_domain": true }
+  ]
+}
