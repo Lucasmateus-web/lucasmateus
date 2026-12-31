@@ -17,8 +17,8 @@ Trabalhos|Work|Trabajos
 Contato|Contact|Contacto
 Portfólio de Lucas Mateus|Lucas Mateus portfolio|Portafolio de Lucas Mateus
 Apresentação|Introduction|Presentación
-Sites, aplicativos e sistemas feitos para o seu negócio.|Websites, apps and systems built for your business.|Sitios, aplicaciones y sistemas hechos para tu negocio.
-Do que a sua empresa precisa?|What does your company need?|¿Qué necesita tu empresa?
+Desenvolvimento de sites, aplicativos e sistemas para empresas.|Website, app and system development for companies.|Desarrollo de sitios, aplicaciones y sistemas para empresas.
+Qual serviço você procura?|Which service are you looking for?|¿Qué servicio buscas?
 site, planilha, aplicativo…|website, spreadsheet, app…|sitio, planilla, aplicación…
 Buscar|Search|Buscar
 Este site aberto no computador|This website on a computer|Este sitio en la computadora
@@ -70,17 +70,19 @@ Avançar para a próxima tela do protótipo|Go to the next prototype screen|Avan
 Telas do VYRO ligadas entre si. Toque no celular para avançar.|VYRO screens linked together. Tap the phone to move on.|Pantallas de VYRO conectadas entre sí. Toca el celular para avanzar.
 Como trabalhamos|How we work|Cómo trabajamos
 Conversa|Talk|Charla
-Você conta como o negócio funciona. Nós organizamos o que a página precisa ter, e em que ordem.|You tell us how the business works. We organize what the page needs, and in what order.|Nos cuentas cómo funciona el negocio. Organizamos lo que la página necesita, y en qué orden.
-Desenho|Design|Diseño
-As telas ganham forma. Você vê, pede ajustes e aprova antes de existir código.|The screens take shape. You see them, ask for changes and approve before any code exists.|Las pantallas toman forma. Las ves, pides ajustes y apruebas antes de que exista código.
+Levantamos objetivo, público, conteúdo e prazo. Com isso definimos as páginas e as funções do projeto.|We map out the goal, audience, content and deadline. That defines the pages and features of the project.|Relevamos objetivo, público, contenido y plazo. Con eso definimos las páginas y las funciones del proyecto.
+Briefing|Briefing|Briefing
+Design|Design|Diseño
+Publicação|Launch|Publicación
+Desenhamos as telas e enviamos para aprovação. A programação começa depois do seu aceite.|We design the screens and send them for approval. Coding starts once you sign off.|Diseñamos las pantallas y las enviamos para aprobación. La programación empieza después de tu visto bueno.
 Código|Code|Código
-Programamos e testamos no celular e no computador. Este trecho desenha as letras da abertura.|We build and test on phones and computers. This piece draws the letters in the opening.|Programamos y probamos en el celular y en la computadora. Este fragmento dibuja las letras de la apertura.
+Programamos e testamos no celular e no computador. O trecho exibido é do código deste site.|We code and test on phones and computers. The excerpt shown is from this website.|Programamos y probamos en el celular y en la computadora. El fragmento mostrado es del código de este sitio.
 No ar|Live|En línea
-O quadro ao lado já é este site funcionando. Daqui em diante ele cresce junto com o negócio.|The frame beside this is the website itself, running. From here it grows with the business.|El cuadro de al lado ya es este sitio funcionando. De aquí en adelante crece junto con el negocio.
+Colocamos o projeto no domínio da empresa e conferimos o funcionamento. O quadro mostra este site no ar.|We put the project on the company domain and check that everything works. The frame shows this website live.|Publicamos el proyecto en el dominio de la empresa y verificamos su funcionamiento. El cuadro muestra este sitio en línea.
 Trabalhos recentes|Recent work|Trabajos recientes
 Ver todos no portfólio|See all in the portfolio|Ver todos en el portafolio
 Trailer do VYRO, com 20 segundos|VYRO trailer, 20 seconds|Tráiler de VYRO, de 20 segundos
-Rede social própria, para iPhone e Android. Em construção.|Our own social network, for iPhone and Android. In development.|Red social propia, para iPhone y Android. En construcción.
+Rede social própria para iPhone e Android, com feed, stories e mensagens. Em construção.|Our own social network for iPhone and Android, with feed, stories and messages. In development.|Red social propia para iPhone y Android, con feed, historias y mensajes. En construcción.
 Ativar som|Turn sound on|Activar sonido
 Tirar som|Turn sound off|Quitar sonido
 Pausar|Pause|Pausar
@@ -88,14 +90,14 @@ Assistir|Play|Ver
 Ver de novo|Watch again|Ver de nuevo
 Tela cheia|Full screen|Pantalla completa
 Ver o andamento|See the progress|Ver el avance
-Tela inicial para Smart TVs LG, com os aplicativos, entradas e canais da própria TV e controle pelas setas.|Home screen for LG Smart TVs, with the TV’s own apps, inputs and channels, controlled with the arrow keys.|Pantalla de inicio para Smart TV LG, con las aplicaciones, entradas y canales del propio televisor y control con las flechas.
-Site de uma empresa de treinamentos de segurança. No ar.|Website for a safety training company. Live.|Sitio de una empresa de capacitación en seguridad. En línea.
+Tela inicial para Smart TVs LG. Reúne aplicativos, entradas e canais, com navegação pelo controle remoto.|Home screen for LG Smart TVs. Brings together apps, inputs and channels, navigated with the remote.|Pantalla de inicio para Smart TV LG. Reúne aplicaciones, entradas y canales, con navegación por control remoto.
+Site institucional de uma empresa de treinamentos de segurança do trabalho. No ar.|Company website for a workplace safety training firm. Live.|Sitio institucional de una empresa de capacitación en seguridad laboral. En línea.
 Lucas Mateus, ver o portfólio|Lucas Mateus, see the portfolio|Lucas Mateus, ver el portafolio
 Projetos, trajetória e currículo.|Projects, background and résumé.|Proyectos, trayectoria y currículum.
 Ver o portfólio|See the portfolio|Ver el portafolio
-Conte o que você precisa|Tell us what you need|Cuéntanos qué necesitas
+Fale sobre o seu projeto|Tell us about your project|Háblanos de tu proyecto
 Seu nome|Your name|Tu nombre
-Sobre o projeto|About the project|Sobre el proyecto
+Descrição do projeto|Project description|Descripción del proyecto
 Falar no WhatsApp|Chat on WhatsApp|Hablar por WhatsApp
 E-mail|Email|Correo
 Copiar|Copy|Copiar
@@ -108,30 +110,30 @@ Projetos|Projects|Proyectos
 Trajetória|Background|Trayectoria
 Site da FluxCode|FluxCode website|Sitio de FluxCode
 Desenvolvedor full stack e designer de interfaces, no Recife.|Full stack developer and interface designer in Recife, Brazil.|Desarrollador full stack y diseñador de interfaces en Recife, Brasil.
-Desenho a tela e escrevo o código. Vim da área de compras de uma empresa de engenharia e hoje conduzo a FluxCode.|I design the screen and write the code. I come from the purchasing department of an engineering company and now run FluxCode.|Diseño la pantalla y escribo el código. Vengo del área de compras de una empresa de ingeniería y hoy dirijo FluxCode.
+Atuo do design da interface ao banco de dados. Trabalhei com compras na Engeman, onde desenvolvi dashboards para a área, e hoje dirijo a FluxCode.|I work from interface design to the database. I worked in purchasing at Engeman, where I built dashboards for the department, and now run FluxCode.|Trabajo desde el diseño de la interfaz hasta la base de datos. Trabajé en compras en Engeman, donde desarrollé dashboards para el área, y hoy dirijo FluxCode.
 Copiar currículo|Copy résumé|Copiar currículum
-Rede social para iPhone e Android, em construção. Marca, telas, aplicativo e banco de dados.|Social network for iPhone and Android, in development. Brand, screens, app and database.|Red social para iPhone y Android, en construcción. Marca, pantallas, aplicación y base de datos.
-Plataforma de imóveis que aproxima clientes e corretores: busca, anúncios e contas separadas.|Real estate platform that connects clients and agents: search, listings and separate accounts.|Plataforma inmobiliaria que acerca a clientes y agentes: búsqueda, anuncios y cuentas separadas.
+Rede social para iPhone e Android, em construção. Marca, interface, aplicativo e banco de dados.|Social network for iPhone and Android, in development. Brand, interface, app and database.|Red social para iPhone y Android, en construcción. Marca, interfaz, aplicación y base de datos.
+Plataforma de imóveis com busca, anúncios e contas separadas para clientes e corretores.|Real estate platform with search, listings and separate accounts for clients and agents.|Plataforma inmobiliaria con búsqueda, anuncios y cuentas separadas para clientes y agentes.
 Painel de compras|Purchasing dashboard|Panel de compras
-Solicitações, pedidos, contratos e prazos de uma obra em um só painel. Os números mostrados são fictícios.|Requests, orders, contracts and deadlines of a construction project in one dashboard. The numbers shown are fictional.|Solicitudes, pedidos, contratos y plazos de una obra en un solo panel. Los números mostrados son ficticios.
+Controle de solicitações, pedidos, contratos e prazos de uma obra. Demonstração com dados fictícios.|Tracks requests, orders, contracts and deadlines on a construction project. Demo with fictional data.|Control de solicitudes, pedidos, contratos y plazos de una obra. Demostración con datos ficticios.
 Site de treinamentos de segurança do trabalho. Interface, animação e desenvolvimento.|Workplace safety training website. Interface, animation and development.|Sitio de capacitación en seguridad laboral. Interfaz, animación y desarrollo.
-Site de um engenheiro eletricista: serviços de automação, projetos feitos e pedido de orçamento.|Website for an electrical engineer: automation services, finished projects and quote requests.|Sitio de un ingeniero eléctrico: servicios de automatización, proyectos realizados y solicitud de presupuesto.
+Site profissional de um engenheiro eletricista, com serviços de automação, projetos e pedido de orçamento.|Professional website for an electrical engineer, with automation services, projects and quote requests.|Sitio profesional de un ingeniero eléctrico, con servicios de automatización, proyectos y solicitud de presupuesto.
 Abrir o site da FluxCode|Open the FluxCode website|Abrir el sitio de FluxCode
-Marca, desenho e código do site do estúdio, com um campo de traços que escreve e responde à busca.|Brand, design and code of the studio website, with a field of strokes that writes and answers the search.|Marca, diseño y código del sitio del estudio, con un campo de trazos que escribe y responde a la búsqueda.
+Marca, design e desenvolvimento do site da empresa, em três idiomas e com modo claro e escuro.|Brand, design and development of the company website, in three languages with light and dark mode.|Marca, diseño y desarrollo del sitio de la empresa, en tres idiomas y con modo claro y oscuro.
 Estudos|Studies|Estudios
-Exercícios de 2025, do começo no desenvolvimento web. O código está aberto no GitHub.|Exercises from 2025, when I started in web development. The code is open on GitHub.|Ejercicios de 2025, de mis inicios en el desarrollo web. El código está abierto en GitHub.
+Exercícios de desenvolvimento web de 2025, com código aberto no GitHub.|Web development exercises from 2025, with open code on GitHub.|Ejercicios de desarrollo web de 2025, con código abierto en GitHub.
 Vitrine de tênis|Sneaker showcase|Vitrina de zapatillas
 Troca de cor e de modelo. HTML, CSS e JavaScript.|Switches color and model. HTML, CSS and JavaScript.|Cambio de color y de modelo. HTML, CSS y JavaScript.
 Jogo de pular obstáculos|Obstacle jumping game|Juego de saltar obstáculos
-Um botão, um salto e a colisão. JavaScript.|One button, one jump and the collision. JavaScript.|Un botón, un salto y la colisión. JavaScript.
+Controle de salto e detecção de colisão. JavaScript.|Jump control and collision detection. JavaScript.|Control de salto y detección de colisión. JavaScript.
 Página de streaming|Streaming page|Página de streaming
-Apresentação de um serviço de filmes fictício.|Presentation of a fictional movie service.|Presentación de un servicio de películas ficticio.
+Página de apresentação de um serviço de filmes fictício.|Landing page for a fictional movie service.|Página de presentación de un servicio de películas ficticio.
 Página institucional|Corporate page|Página institucional
 Estudo de estrutura e grade com Bootstrap.|A study of structure and grid with Bootstrap.|Estudio de estructura y cuadrícula con Bootstrap.
 Próximos projetos|Next projects|Próximos proyectos
-Este espaço está reservado para os trabalhos que entram a seguir.|This space is reserved for the work that comes next.|Este espacio está reservado para los trabajos que vienen.
-Ferramentas e onde foram usadas|Tools and where they were used|Herramientas y dónde se usaron
-Escolha uma para ver o projeto.|Pick one to see the project.|Elige una para ver el proyecto.
+Novos trabalhos serão publicados aqui.|New work will be published here.|Los nuevos trabajos se publicarán aquí.
+Ferramentas e tecnologias|Tools and technologies|Herramientas y tecnologías
+Selecione uma para ver onde foi usada.|Select one to see where it was used.|Selecciona una para ver dónde se usó.
 Experiência|Experience|Experiencia
 Freelancer|Freelancer|Freelancer
 Sites, aplicativos e sistemas|Websites, apps and systems|Sitios, aplicaciones y sistemas
@@ -148,13 +150,13 @@ out. 2025 a abr. 2026|Oct 2025 to Apr 2026|oct. 2025 a abr. 2026
 set. a out. 2025|Sep to Oct 2025|sept. a oct. 2025
 out. 2023 a mai. 2025|Oct 2023 to May 2025|oct. 2023 a may. 2025
 Próximos passos|Next steps|Próximos pasos
-Concluir Engenharia de Software, publicar o VYRO nas lojas de aplicativos e fazer a FluxCode atender empresas de todo o Brasil.|Finish my Software Engineering degree, release VYRO in the app stores and have FluxCode serve companies all over Brazil.|Terminar Ingeniería de Software, publicar VYRO en las tiendas de aplicaciones y lograr que FluxCode atienda a empresas de todo Brasil.
+Concluir a graduação em Engenharia de Software, publicar o VYRO na App Store e no Google Play e ampliar o atendimento da FluxCode para todo o Brasil.|Complete my Software Engineering degree, release VYRO on the App Store and Google Play, and extend FluxCode’s service to all of Brazil.|Terminar la carrera de Ingeniería de Software, publicar VYRO en App Store y Google Play y ampliar la atención de FluxCode a todo Brasil.
 Vamos conversar|Let’s talk|Hablemos
 Ver projeto|View project|Ver proyecto
 Projeto|Project|Proyecto
 Voltar aos trabalhos|Back to work|Volver a los trabajos
-O Luiz Fernando treina brigadas de incêndio e equipes que trabalham em altura e em espaço confinado. O site precisava mostrar isso logo de cara, e não só dizer.|Luiz Fernando trains fire brigades and teams that work at height and in confined spaces. The website had to show that right away, not just say it.|Luiz Fernando capacita a brigadas contra incendios y a equipos que trabajan en altura y en espacios confinados. El sitio debía mostrarlo desde el inicio, no solo decirlo.
-Por isso a página abre em chamas. Conforme a pessoa rola, o extintor entra em cena e apaga o fogo. Dali em diante quem conta a história são as fotos dos treinamentos, e o pedido chega escrito no WhatsApp.|So the page opens in flames. As you scroll, the extinguisher comes in and puts out the fire. From there the training photos tell the story, and the request arrives already written on WhatsApp.|Por eso la página abre en llamas. Al desplazarse, el extintor entra en escena y apaga el fuego. Desde ahí las fotos de los entrenamientos cuentan la historia, y el pedido llega escrito por WhatsApp.
+A CONS.TREIN, de Luiz Fernando, treina brigadas de incêndio e equipes que trabalham em altura e em espaço confinado. O site apresenta os oito treinamentos e recebe os pedidos pelo WhatsApp.|CONS.TREIN, run by Luiz Fernando, trains fire brigades and teams that work at height and in confined spaces. The website presents the eight courses and takes requests through WhatsApp.|CONS.TREIN, de Luiz Fernando, capacita a brigadas contra incendios y a equipos que trabajan en altura y en espacios confinados. El sitio presenta los ocho entrenamientos y recibe los pedidos por WhatsApp.
+A abertura tem fogo e um extintor em 3D controlados pela rolagem da página. As fotos são do acervo da empresa, e a mensagem do pedido já chega preenchida.|The opening has 3D fire and an extinguisher controlled by scrolling. The photos come from the company archive, and the request message arrives already filled in.|La apertura tiene fuego y un extintor en 3D controlados por el desplazamiento. Las fotos son del archivo de la empresa, y el mensaje del pedido ya llega completo.
 Abrir constrein.vercel.app|Open constrein.vercel.app|Abrir constrein.vercel.app
 Cliente|Client|Cliente
 Trabalho|Work|Trabajo
@@ -167,8 +169,8 @@ Resgatista com cilindro de ar dentro de um túnel|Rescuer with an air cylinder i
 Profissional de macacão laranja no interior de um tanque|Worker in orange coveralls inside a tank|Profesional con overol naranja dentro de un tanque
 Descida por corda diante dos prédios da cidade|Rope descent in front of the city buildings|Descenso con cuerda frente a los edificios de la ciudad
 Fotos do acervo da CONS.TREIN, publicadas no site.|Photos from the CONS.TREIN archive, published on its website.|Fotos del archivo de CONS.TREIN, publicadas en su sitio.
-A tela inicial das Smart TVs costuma misturar anúncios com o que a pessoa quer abrir. O FluxCode TV põe na frente os aplicativos, as entradas e os canais que já estão na TV.|Smart TV home screens tend to mix ads with what people want to open. FluxCode TV puts the apps, inputs and channels already on the TV first.|La pantalla de inicio de los Smart TV suele mezclar anuncios con lo que la persona quiere abrir. FluxCode TV pone primero las aplicaciones, las entradas y los canales que ya están en el televisor.
-Tudo funciona pelas setas do controle remoto. São oito temas de cor, e cada aplicativo ganha um fundo próprio.|Everything works with the arrows on the remote. There are eight color themes, and each app gets its own background.|Todo funciona con las flechas del control remoto. Hay ocho temas de color, y cada aplicación tiene su propio fondo.
+Tela inicial para Smart TVs LG que reúne em um só lugar os aplicativos, as entradas e os canais disponíveis no aparelho.|Home screen for LG Smart TVs that gathers the apps, inputs and channels available on the set in one place.|Pantalla de inicio para Smart TV LG que reúne en un solo lugar las aplicaciones, las entradas y los canales disponibles en el equipo.
+A navegação é feita pelas setas do controle remoto. São oito temas de cor e um fundo próprio para cada aplicativo.|Navigation uses the arrows on the remote. There are eight color themes and a dedicated background for each app.|La navegación se hace con las flechas del control remoto. Hay ocho temas de color y un fondo propio para cada aplicación.
 Ver o código no GitHub|See the code on GitHub|Ver el código en GitHub
 Plataforma|Platform|Plataforma
 Smart TVs LG com webOS|LG Smart TVs with webOS|Smart TV LG con webOS
@@ -177,8 +179,8 @@ JavaScript, HTML e CSS|JavaScript, HTML and CSS|JavaScript, HTML y CSS
 Versão 3.2, instalada pelo modo desenvolvedor da LG|Version 3.2, installed through LG developer mode|Versión 3.2, instalada con el modo desarrollador de LG
 Tela inicial do FluxCode TV com o aplicativo Vídeos em destaque|FluxCode TV home screen with the Videos app highlighted|Pantalla de inicio de FluxCode TV con la aplicación Videos destacada
 Telas da prévia do projeto, com aplicativos de exemplo.|Screens from the project preview, with sample apps.|Pantallas de la vista previa del proyecto, con aplicaciones de ejemplo.
-O ImovLife junta quem procura uma casa e quem trabalha com imóveis. A busca por cidade, bairro, valor e quartos fica logo na abertura.|ImovLife brings together people looking for a home and people who work in real estate. Search by city, neighborhood, price and bedrooms sits right at the top.|ImovLife reúne a quien busca una casa y a quien trabaja con inmuebles. La búsqueda por ciudad, barrio, precio y dormitorios está en la apertura.
-Por trás, a interface e o servidor são separados. Clientes e corretores entram com contas diferentes, e cada um acessa só o que é seu.|Behind it, the interface and the server are separate. Clients and agents sign in with different accounts, and each one only reaches what is theirs.|Por detrás, la interfaz y el servidor están separados. Clientes y agentes entran con cuentas diferentes, y cada uno accede solo a lo suyo.
+Plataforma de imóveis para clientes e corretores. A página inicial traz a busca por cidade, bairro, valor e número de quartos.|Real estate platform for clients and agents. The home page has search by city, neighborhood, price and number of bedrooms.|Plataforma inmobiliaria para clientes y agentes. La página de inicio tiene búsqueda por ciudad, barrio, precio y número de dormitorios.
+A interface e o servidor são independentes. Clientes e corretores têm contas diferentes, com acesso apenas aos próprios dados.|The interface and the server are independent. Clients and agents have different accounts, with access only to their own data.|La interfaz y el servidor son independientes. Clientes y agentes tienen cuentas diferentes, con acceso solo a sus propios datos.
 Interface, servidor e banco de dados|Interface, server and database|Interfaz, servidor y base de datos
 Interface|Interface|Interfaz
 React, TypeScript, Tailwind e Framer Motion|React, TypeScript, Tailwind and Framer Motion|React, TypeScript, Tailwind y Framer Motion
@@ -188,14 +190,14 @@ Ano|Year|Año
 Página inicial do ImovLife no computador|ImovLife home page on a computer|Página de inicio de ImovLife en la computadora
 Página inicial do ImovLife no celular|ImovLife home page on a phone|Página de inicio de ImovLife en el celular
 Telas do projeto em execução. Os imóveis são de exemplo.|Screens of the project running. The listings are samples.|Pantallas del proyecto en ejecución. Los inmuebles son de ejemplo.
-Em uma obra, as compras vivem espalhadas em planilhas. Este painel lê as planilhas de solicitações e de pedidos e mostra o que está em andamento, o que atrasou e quanto já foi comprado.|On a construction project, purchases live scattered across spreadsheets. This dashboard reads the request and order sheets and shows what is in progress, what is late and how much has been bought.|En una obra, las compras viven dispersas en planillas. Este panel lee las planillas de solicitudes y de pedidos y muestra lo que está en curso, lo que se atrasó y cuánto ya se compró.
-Contratos e locações perto do vencimento viram alertas antes de virarem problema.|Contracts and rentals close to expiring become alerts before they become a problem.|Los contratos y alquileres próximos a vencer se vuelven alertas antes de volverse un problema.
+O painel lê as planilhas de solicitações e de pedidos de uma obra e mostra o que está em andamento, o que está atrasado e o valor já comprado.|The dashboard reads a construction project’s request and order sheets and shows what is in progress, what is late and the amount already purchased.|El panel lee las planillas de solicitudes y de pedidos de una obra y muestra lo que está en curso, lo que está atrasado y el valor ya comprado.
+Contratos e locações próximos do vencimento geram alertas.|Contracts and rentals close to expiring trigger alerts.|Los contratos y alquileres próximos a vencer generan alertas.
 React, TypeScript, Tailwind e Recharts|React, TypeScript, Tailwind and Recharts|React, TypeScript, Tailwind y Recharts
 Node.js, Express, Prisma e PostgreSQL|Node.js, Express, Prisma and PostgreSQL|Node.js, Express, Prisma y PostgreSQL
 Indicadores do painel de compras|Purchasing dashboard indicators|Indicadores del panel de compras
 Fornecedores, compradores e atrasos no painel|Suppliers, buyers and delays in the dashboard|Proveedores, compradores y atrasos en el panel
 Nomes, datas e valores destas telas são fictícios.|Names, dates and amounts on these screens are fictional.|Los nombres, fechas y valores de estas pantallas son ficticios.
-O Ikaro é engenheiro eletricista e trabalha com automação. O site apresenta a formação, os serviços e os projetos dele, e leva direto ao pedido de orçamento.|Ikaro is an electrical engineer who works with automation. The website presents his education, services and projects, and leads straight to a quote request.|Ikaro es ingeniero eléctrico y trabaja con automatización. El sitio presenta su formación, sus servicios y sus proyectos, y lleva directo a la solicitud de presupuesto.
+Site profissional de Ikaro Karkachi, engenheiro eletricista com atuação em automação. Reúne formação, serviços, projetos e pedido de orçamento.|Professional website for Ikaro Karkachi, an electrical engineer working in automation. It covers education, services, projects and quote requests.|Sitio profesional de Ikaro Karkachi, ingeniero eléctrico que trabaja en automatización. Reúne formación, servicios, proyectos y solicitud de presupuesto.
 Abrir ikarosolutions.vercel.app|Open ikarosolutions.vercel.app|Abrir ikarosolutions.vercel.app
 Ikaro Karkachi, engenheiro eletricista|Ikaro Karkachi, electrical engineer|Ikaro Karkachi, ingeniero eléctrico
 Interface e desenvolvimento|Interface and development|Interfaz y desarrollo
@@ -203,10 +205,10 @@ Next.js e React|Next.js and React|Next.js y React
 Seção sobre a carreira no site do Ikaro Karkachi|Career section on the Ikaro Karkachi website|Sección sobre la carrera en el sitio de Ikaro Karkachi
 Site do Ikaro Karkachi no celular|Ikaro Karkachi website on a phone|Sitio de Ikaro Karkachi en el celular
 Telas do site.|Screens from the website.|Pantallas del sitio.
-O VYRO é a rede social que a FluxCode está criando por conta própria: feed, stories, conversas e um perfil que cada pessoa monta do seu jeito.|VYRO is the social network FluxCode is building on its own: feed, stories, chats and a profile each person sets up their way.|VYRO es la red social que FluxCode está creando por cuenta propia: feed, historias, conversaciones y un perfil que cada persona arma a su manera.
-O aplicativo ainda está em construção. Estas são telas reais do projeto, com pessoas e publicações fictícias.|The app is still in development. These are real screens from the project, with fictional people and posts.|La aplicación aún está en construcción. Estas son pantallas reales del proyecto, con personas y publicaciones ficticias.
+Rede social desenvolvida pela FluxCode, com feed, stories, mensagens e perfil personalizável.|Social network developed by FluxCode, with feed, stories, messages and a customizable profile.|Red social desarrollada por FluxCode, con feed, historias, mensajes y perfil personalizable.
+O aplicativo está em construção. As telas são do projeto real, com pessoas e publicações fictícias.|The app is in development. The screens are from the actual project, with fictional people and posts.|La aplicación está en construcción. Las pantallas son del proyecto real, con personas y publicaciones ficticias.
 Tela Explorar do VYRO sendo montada em partes|VYRO Explore screen being assembled piece by piece|Pantalla Explorar de VYRO armándose por partes
-Em construção, uma parte de cada vez|In development, one piece at a time|En construcción, una parte a la vez
+Andamento do projeto|Project status|Estado del proyecto
 Marca e desenho das telas|Brand and screen design|Marca y diseño de las pantallas
 Pronto|Done|Listo
 Contas, banco de dados e feed|Accounts, database and feed|Cuentas, base de datos y feed
@@ -228,25 +230,25 @@ Automação|Automation|Automatización
 Sistema web|Web system|Sistema web
 Design de interface|Interface design|Diseño de interfaz
 Protótipo|Prototype|Prototipo
-Apresenta o negócio e leva o cliente até o contato.|Presents the business and takes the customer to the contact.|Presenta el negocio y lleva al cliente hasta el contacto.
-Para quem ainda manda o Instagram quando pedem o site, ou tem um site que já não representa a empresa.|For those who still send their Instagram when asked for a website, or whose website no longer represents the company.|Para quien todavía envía el Instagram cuando le piden el sitio, o tiene un sitio que ya no representa a la empresa.
-Um produto ou serviço, uma página, um pedido.|One product or service, one page, one order.|Un producto o servicio, una página, un pedido.
-Para lançar um curso, um evento ou um produto e receber pedidos sem depender só das redes.|To launch a course, an event or a product and take orders without relying only on social media.|Para lanzar un curso, un evento o un producto y recibir pedidos sin depender solo de las redes.
-Do desenho das telas ao app no iPhone e no Android.|From screen design to the app on iPhone and Android.|Del diseño de las pantallas a la app en iPhone y Android.
-Para quando o cliente ou a equipe precisa usar todo dia, no bolso.|For when customers or the team need it every day, in their pocket.|Para cuando el cliente o el equipo necesita usarla todos los días, en el bolsillo.
-Os números da operação em uma tela só.|The numbers of the operation on a single screen.|Los números de la operación en una sola pantalla.
-Para quem fecha o mês juntando planilhas e quer enxergar o que está acontecendo hoje.|For those who close the month merging spreadsheets and want to see what is happening today.|Para quien cierra el mes juntando planillas y quiere ver lo que está pasando hoy.
-Tarefas repetidas passam a acontecer sozinhas.|Repeated tasks start happening on their own.|Las tareas repetidas pasan a hacerse solas.
-Para equipes que copiam e colam a mesma informação em lugares diferentes.|For teams that copy and paste the same information in different places.|Para equipos que copian y pegan la misma información en lugares distintos.
-Cadastros, documentos e etapas em um só lugar.|Records, documents and steps in one place.|Registros, documentos y etapas en un solo lugar.
-Para processos que hoje vivem em pastas, e-mails e na memória de alguém.|For processes that live today in folders, emails and someone’s memory.|Para procesos que hoy viven en carpetas, correos y en la memoria de alguien.
-Telas prontas para programar, com a cara da sua marca.|Screens ready to be coded, with the look of your brand.|Pantallas listas para programar, con la cara de tu marca.
-Para quem já tem quem programe, ou quer melhorar um produto que existe.|For those who already have developers, or want to improve an existing product.|Para quien ya tiene quien programe, o quiere mejorar un producto que existe.
-Sua ideia clicável, antes de investir no produto inteiro.|Your idea, clickable, before investing in the whole product.|Tu idea, navegable, antes de invertir en el producto completo.
-Para testar com clientes ou mostrar a um sócio, com apoio de inteligência artificial para chegar rápido.|To test with customers or show a partner, using artificial intelligence to get there fast.|Para probar con clientes o mostrar a un socio, con apoyo de inteligencia artificial para llegar rápido.
-Pedir este serviço|Request this service|Pedir este servicio
-Perguntar se fazemos|Ask if we do it|Preguntar si lo hacemos
-Isso não está na lista, mas pode ser possível. Sua busca vai junto na mensagem.|It is not on the list, but it may be possible. Your search goes with the message.|No está en la lista, pero puede ser posible. Tu búsqueda va en el mensaje.
+Site institucional com serviços, trabalhos realizados e contato direto pelo WhatsApp.|Company website with services, completed work and direct contact through WhatsApp.|Sitio institucional con servicios, trabajos realizados y contacto directo por WhatsApp.
+Inclui design das páginas, organização dos textos, versão para celular e publicação.|Includes page design, text organization, mobile version and publishing.|Incluye diseño de las páginas, organización de los textos, versión para celular y publicación.
+Página única para um produto, curso ou evento, com botão de compra ou de contato.|Single page for a product, course or event, with a buy or contact button.|Página única para un producto, curso o evento, con botón de compra o de contacto.
+Inclui roteiro, design, desenvolvimento e medição de visitas e cliques.|Includes page outline, design, development and tracking of visits and clicks.|Incluye guion, diseño, desarrollo y medición de visitas y clics.
+Aplicativo para iPhone e Android, com login e banco de dados.|App for iPhone and Android, with login and database.|Aplicación para iPhone y Android, con inicio de sesión y base de datos.
+Inclui design das telas, desenvolvimento e preparação para a App Store e o Google Play.|Includes screen design, development and preparation for the App Store and Google Play.|Incluye diseño de las pantallas, desarrollo y preparación para App Store y Google Play.
+Painel de indicadores montado a partir das planilhas e dos dados que a empresa já usa.|Metrics dashboard built from the spreadsheets and data the company already uses.|Panel de indicadores creado a partir de las planillas y los datos que la empresa ya usa.
+Inclui organização dos dados, definição dos indicadores e filtros por período e área.|Includes data organization, choice of metrics and filters by period and department.|Incluye organización de los datos, definición de los indicadores y filtros por período y área.
+Integração entre e-mail, planilhas e sistemas para reduzir tarefas manuais.|Integration between email, spreadsheets and systems to reduce manual tasks.|Integración entre correo, planillas y sistemas para reducir tareas manuales.
+Inclui levantamento da tarefa atual, avisos por e-mail ou mensagem e registro das execuções.|Includes a review of the current task, email or message alerts and a log of each run.|Incluye relevamiento de la tarea actual, avisos por correo o mensaje y registro de las ejecuciones.
+Sistema com login para controlar cadastros, documentos e aprovações.|Login-based system to manage records, documents and approvals.|Sistema con inicio de sesión para controlar registros, documentos y aprobaciones.
+Inclui controle de acesso, acompanhamento por etapa e relatórios.|Includes access control, step-by-step tracking and reports.|Incluye control de acceso, seguimiento por etapa e informes.
+Telas de sites e aplicativos desenhadas no Figma, prontas para o desenvolvimento.|Website and app screens designed in Figma, ready for development.|Pantallas de sitios y aplicaciones diseñadas en Figma, listas para el desarrollo.
+Inclui análise das telas atuais, protótipo navegável e guia de cores, textos e componentes.|Includes a review of current screens, a clickable prototype and a guide to colors, text and components.|Incluye análisis de las pantallas actuales, prototipo navegable y guía de colores, textos y componentes.
+Versão navegável do produto para testar com clientes antes do desenvolvimento completo.|Clickable version of the product to test with customers before full development.|Versión navegable del producto para probar con clientes antes del desarrollo completo.
+Inclui definição das funções principais, telas, navegação e lista das próximas etapas.|Includes definition of the main features, screens, navigation and a list of next steps.|Incluye definición de las funciones principales, pantallas, navegación y lista de las próximas etapas.
+Falar sobre este serviço|Talk about this service|Hablar sobre este servicio
+Consultar outro serviço|Ask about another service|Consultar otro servicio
+Este serviço não está na lista. Envie sua busca para avaliarmos o projeto.|This service is not on the list. Send your search so we can assess the project.|Este servicio no está en la lista. Envía tu búsqueda para que evaluemos el proyecto.
 aplicativo para iPhone e Android|app for iPhone and Android|aplicación para iPhone y Android
 código do aplicativo|app code|código de la aplicación
 contas, banco de dados e regras de acesso|accounts, database and access rules|cuentas, base de datos y reglas de acceso
@@ -279,7 +281,7 @@ const M=[[/^Abrir o projeto (.+)$/,a=>`Open the ${a} project`,a=>`Abrir el proye
  [/^Procurei por "(.+)" e quero saber se vocês fazem\.$/,a=>`I searched for "${a}" and want to know if you do it.`,a=>`Busqué "${a}" y quiero saber si lo hacen.`],
  [/^(.+) no projeto (.+?): (.+)\.$/,(a,b,c)=>`${a} in the ${b} project: ${c}.`,(a,b,c)=>`${a} en el proyecto ${b}: ${c}.`],
  [/^(.+) na Engeman: (.+)\.$/,(a,c)=>`${a} at Engeman: ${c}.`,(a,c)=>`${a} en Engeman: ${c}.`],
- [/^(.+) faz parte do que o Lucas já usa\. Ainda sem projeto publicado aqui\.$/,a=>`${a} is part of what Lucas already uses. No project published here yet.`,a=>`${a} es parte de lo que Lucas ya usa. Aún sin proyecto publicado aquí.`],
+ [/^(.+): ainda sem projeto publicado aqui\.$/,a=>`${a}: no project published here yet.`,a=>`${a}: aún sin proyecto publicado aquí.`],
  [/^Figma: desenho de telas\.$/,()=>'Figma: screen design.',()=>'Figma: diseño de pantallas.'],
  [/^(.+), (cursando|concluído)$/,(a,b)=>`${a}, ${b}`,(a,b)=>`${a}, ${b}`],
  [/^(.+?[.!?]) (Para .+)$/,(a,b)=>`${a} ${b}`,(a,b)=>`${a} ${b}`]];
@@ -291,7 +293,7 @@ const atrib=(e,a)=>{if(!e.hasAttribute(a))return;const g=ats.get(e)||{},v=e.getA
 const arvore=n=>{if(n.nodeType===3)return texto(n);if(n.nodeType!==1)return;const w=document.createTreeWalker(n,5);let x=n;do{x.nodeType===3?texto(x):ATR.forEach(a=>atrib(x,a))}while(x=w.nextNode())};
 new MutationObserver(l=>{for(const m of l){if(m.type==='childList')m.addedNodes.forEach(arvore);else if(m.type==='characterData')texto(m.target);else atrib(m.target,m.attributeName)}}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATR});
 const guarda=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},le=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
-const idioma=l=>{ling=D[l]?l:'pt';raiz.lang={pt:'pt-BR',en:'en',es:'es'}[ling];arvore(document.body);document.querySelectorAll('.lg').forEach(e=>{e.querySelector('b').textContent=ling.toUpperCase();e.querySelector('select').value=ling});const d=document.querySelector('meta[name=description]');if(d)d.content={pt:'Sites, aplicativos e sistemas feitos no Recife. Conheça os serviços da FluxCode e o portfólio de Lucas Mateus.',en:'Websites, apps and systems made in Recife, Brazil. See the FluxCode services and the Lucas Mateus portfolio.',es:'Sitios, aplicaciones y sistemas hechos en Recife, Brasil. Conoce los servicios de FluxCode y el portafolio de Lucas Mateus.'}[ling];dispatchEvent(new Event('idioma'))};
+const idioma=l=>{ling=D[l]?l:'pt';raiz.lang={pt:'pt-BR',en:'en',es:'es'}[ling];arvore(document.body);document.querySelectorAll('.lg').forEach(e=>{e.querySelector('b').textContent=ling.toUpperCase();e.querySelector('select').value=ling});const d=document.querySelector('meta[name=description]');if(d)d.content={pt:'Desenvolvimento de sites, aplicativos, dashboards e sistemas web para empresas. Estúdio em Recife, Pernambuco.',en:'Website, app, dashboard and web system development for companies. Studio in Recife, Brazil.',es:'Desarrollo de sitios, aplicaciones, dashboards y sistemas web para empresas. Estudio en Recife, Brasil.'}[ling];dispatchEvent(new Event('idioma'))};
 window.T=s=>T(s)??s;window.LING=()=>ling;
 document.querySelectorAll('.lg select').forEach(s=>s.onchange=()=>{guarda('idioma',s.value);idioma(s.value)});
 addEventListener('DOMContentLoaded',()=>{const u=new URLSearchParams(location.search).get('lang')||le('idioma');if(u&&u!=='pt')idioma(u)});
